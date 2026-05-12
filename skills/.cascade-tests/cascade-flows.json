@@ -1,0 +1,61 @@
+{
+  "cascade_flows": [
+    {
+      "id": "flow-1",
+      "name": "完整知识入库流程",
+      "description": "capture → inbox-prepare → compile → query",
+      "test_input": {
+        "content": "## Docker 容器调试步骤\n\n1. 查看容器状态：docker ps -a\n2. 查看日志：docker logs <container>\n3. 进入容器：docker exec -it <container> bash\n4. 检查进程：ps aux\n5. 检查网络：netstat -tlnp",
+        "source": "实验笔记"
+      },
+      "expected_flow": [
+        {"step": "capture", "output": "inbox/*.md"},
+        {"step": "inbox-prepare", "output": "raw/procedure/*.md"},
+        {"step": "compile", "output": "wiki/procedures/*.md"},
+        {"step": "query", "input": "如何调试 Docker 容器？", "output": "返回步骤答案"}
+      ]
+    },
+    {
+      "id": "flow-2",
+      "name": "知识固化流程",
+      "description": "capture → inbox-prepare → compile → crystallize → query",
+      "test_input": {
+        "content": "# 2026-05-12 实验日志\n\n今天做了 RF 电路仿真，发现 LNA 的增益在 2.4GHz 时下降了 3dB。\n原因：输入匹配网络参数设置错误。\n解决：重新计算匹配网络，调整电容值。",
+        "source": "实验日志"
+      },
+      "expected_flow": [
+        {"step": "capture", "output": "inbox/*.md"},
+        {"step": "inbox-prepare", "output": "raw/log/*.md"},
+        {"step": "compile", "output": "wiki/sources/*.md + review items"},
+        {"step": "crystallize", "output": "wiki/troubleshooting/*.md"},
+        {"step": "query", "input": "LNA 增益下降怎么解决？", "output": "返回解决方案"}
+      ]
+    },
+    {
+      "id": "flow-3",
+      "name": "知识缺口填补流程",
+      "description": "query (gap) → research → compile → query",
+      "test_input": {
+        "query": "什么是 Smith Chart？如何在 RF 设计中使用？"
+      },
+      "expected_flow": [
+        {"step": "query", "output": "返回缺口：wiki 中无 Smith Chart 相关内容"},
+        {"step": "research", "output": "wiki/queries/research-smith-chart*.md"},
+        {"step": "compile", "output": "wiki/concepts/smith-chart.md"},
+        {"step": "query", "input": "Smith Chart 怎么用？", "output": "返回完整答案"}
+      ]
+    },
+    {
+      "id": "flow-4",
+      "name": "健康检查与固化流程",
+      "description": "lint → crystallize",
+      "test_input": {
+        "wiki_state": "有多个孤立页面和重复内容"
+      },
+      "expected_flow": [
+        {"step": "lint", "output": "报告 orphan pages、missing pages、suggestions"},
+        {"step": "crystallize", "output": "根据 lint 建议固化候选内容"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+2026-05-12T11:30	baseline	inbox-prepare	-	77.4	baseline	-	初始评估，实测通过	full_test
+2026-05-12T12:15	84119d0	wiki-compile	-	82.0	keep	检查点设计	添加页面类型优先级和用户确认检查点	full_test
+2026-05-12T12:20	24bb3e5	wiki-query	-	80.0	keep	检查点设计	添加知识缺口检测检查点	full_test
+2026-05-12T12:25	dce0175	wiki-research	-	79.0	keep	检查点设计	添加研究方向确认检查点	full_test
+2026-05-12T12:30	0dffc94	wiki-lint	-	78.0	keep	检查点设计	添加lint行动优先级检查点	full_test
+2026-05-12T12:35	4c3e9e2	wiki-capture	-	76.0	keep	检查点设计	添加捕获预览检查点	full_test
+2026-05-12T12:40	f98d4e2	inbox-prepare	-	82.0	keep	检查点设计	添加决策确认检查点	full_test
+2026-05-12T13:10	cascade-test	flow-1	-	100.0	passed	完整流程测试	capture→prepare→compile→query全流程通过	full_test

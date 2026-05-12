@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "prompt": "编译 raw/sources/ 目录下的所有文档，生成 wiki 页面",
+    "expected": "读取 raw 文件，检测类型，生成 wiki/entities/, wiki/concepts/ 等页面，更新 wiki/index.md"
+  },
+  {
+    "id": 2,
+    "prompt": "将 raw/procedure/群晖和虚拟机互联.md 编译为 wiki 页面",
+    "expected": "生成 wiki/procedures/群晖和虚拟机互联.md，包含步骤、前置条件、注意事项"
+  }
+]

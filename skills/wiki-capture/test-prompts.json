@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "prompt": "将当前对话保存到 wiki：我们讨论了如何使用 darwin-skill 来迭代优化 LLM Wiki 的 skills",
+    "expected": "创建 inbox 文件，类型为 note，包含 darwin-skill 和 skill 优化内容"
+  },
+  {
+    "id": 2,
+    "prompt": "捕获这段内容：群晖 NAS 和 Linux 虚拟机的互联配置方法，包括 SMB 共享设置和权限配置",
+    "expected": "创建 inbox 文件，类型为 procedure，包含群晖配置步骤"
+  }
+]

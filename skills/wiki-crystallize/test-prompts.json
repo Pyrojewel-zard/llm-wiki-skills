@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "prompt": "将日志中重复出现的部署步骤固化为 procedure",
+    "expected": "识别重复模式，生成 wiki/procedures/ 下的标准化流程文档"
+  },
+  {
+    "id": 2,
+    "prompt": "将调试笔记中的问题解决方案提升为 troubleshooting 文档",
+    "expected": "提取问题-解决方案对，生成 wiki/troubleshooting/ 文档"
+  }
+]
